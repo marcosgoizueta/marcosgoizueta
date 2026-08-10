@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Marcos Goizueta</h1>
+<h1 align="center">Hi, I'm Marcos Goizueta</h1>
 <h3 align="center">Full Stack Developer & Software Engineering Student</h3>
 
 <p align="center">
@@ -11,9 +11,9 @@
 
 ---
 
-- 🌱 **Currently exploring:** Spec Driven Development (SDD), AI Agent Orchestration, and UI Design Systems.
-- 🎓 **Education:** Final-year Information Systems Engineering student at Universidad Nacional del Sur.
-- 📫 **How to reach me:** `goizuetamarcos02@gmail.com`
+- **Currently exploring:** Spec Driven Development (SDD), AI Agent Orchestration, and UI Design Systems.
+- **Education:** Final-year Information Systems Engineering student at Universidad Nacional del Sur.
+- **How to reach me:** `goizuetamarcos02@gmail.com`
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -60,8 +60,4 @@
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
   </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=marcosgoizueta&show_icons=true&locale=en&layout=compact" alt="marcosgoizueta" />
 </p>
