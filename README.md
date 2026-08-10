@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  I actively research and apply <b>Spec Driven Development (SDD)</b> workflows, <b>AI agent orchestration</b>, and agile practices to build solid software. Beyond clean architecture, I care deeply about product identity—I constantly follow creative web design trends and UI innovations to craft polished, non-generic interfaces with a unique visual touch.
+  I actively research and apply <b>Spec Driven Development (SDD)</b> workflows, <b>AI agent orchestration</b>, and agile practices to build solid software. Beyond clean architecture, I care deeply about product identity, I constantly follow creative web design trends and UI innovations to craft polished, non-generic interfaces with a unique visual touch.
 </p>
 
 ---
