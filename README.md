@@ -1,26 +1,14 @@
-<h1 align="center">Hi, I'm Marcos Goizueta</h1>
-<h3 align="center">Full Stack Developer & Software Engineering Student</h3>
+# Hi, I'm Marcos Goizueta
 
-<p align="center">
-  Advanced Software Engineering student and Full Stack Developer focused on web applications using <b>Angular</b>, <b>TypeScript</b>, and <b>Python</b>.
-</p>
+### Full Stack Developer & Information Systems Engineering Student
 
-<p align="center">
-  I actively research and apply <b>Spec Driven Development (SDD)</b> workflows, <b>AI agent orchestration</b>, and agile practices to build solid software. Beyond clean architecture, I care deeply about product identity, I constantly follow creative web design trends and UI innovations to craft polished, non-generic interfaces with a unique visual touch.
-</p>
+I build software from the database to the interface, mostly with **React**, **Next.js** and **Angular**, and integrate language models. I care about choosing the right architecture and giving each product its own visual identity.
 
----
+**[See my portfolio →](https://marcosgoizueta.vercel.app/en/)**
 
-- **Currently exploring:** Spec Driven Development (SDD), AI Agent Orchestration, and UI Design Systems.
-- **Education:** Final-year Information Systems Engineering student at Universidad Nacional del Sur.
-- **How to reach me:** `goizuetamarcos02@gmail.com`
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/marcos-goizueta" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="marcos-goizueta" height="30" width="40" />
-  </a>
-</p>
+- **Education:** final-year student at Universidad Nacional del Sur
+- **Exploring:** AI agent workflows, Spec Driven Development and UI design systems
+- **Contact:** goizuetamarcos02@gmail.com · [LinkedIn](https://www.linkedin.com/in/marcos-goizueta)
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
